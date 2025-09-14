@@ -1,0 +1,79 @@
+.container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+
+ .imageBox {
+    width: 50%;
+    margin: 0 auto; // لتوسيط الصورة
+    overflow: hidden;
+    border-radius: 10px;
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+      &:hover {
+        transform: scale(1.05);
+      }
+    }
+  }
+
+  .d-flex {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+
+    h1.card-title {
+      font-size: 1.8rem;
+      font-weight: 700;
+      margin: 0;
+      color: #333;
+    }
+
+    button {
+      padding: 0.5rem 1.2rem;
+      font-size: 1rem;
+      border-radius: 8px;
+    }
+  }
+
+  .card-subtitle {
+    font-size: 0.9rem;
+    color: #888;
+  }
+
+  hr {
+    margin: 1rem 0;
+    border: none;
+    border-top: 1px solid #eee;
+  }
+
+  .card-text {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #555;
+  }
+
+  @media (max-width: 768px) {
+    padding: 1rem;
+
+    .d-flex {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.5rem;
+
+      button {
+        align-self: flex-end;
+      }
+    }
+
+    h1.card-title {
+      font-size: 1.5rem;
+    }
+  }
+}

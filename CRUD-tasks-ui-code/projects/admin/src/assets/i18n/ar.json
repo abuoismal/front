@@ -1,0 +1,59 @@
+{
+  "tasks": {
+    "addTask": "إضافة مهمة",
+    "complete": "اكتمال",
+    "Search": "بحث",
+    "Thestatus": "الحالة",
+    "update": "تحديث",
+    "Enteradaterange": "أدخل نطاق التاريخ",
+    "ByUser": "بواسطة المستخدم",
+    "Delete": "حذف",
+    "Update": "تحديث",
+    "Status": "الحالة",
+    "DeadLineDate": "تاريخ الانتهاء",
+    "User": "المستخدم",
+    "Title": "العنوان",
+    "Image": "صورة",
+    "InProgress": "قيد التقدم",
+    "Moahamed": "محمد",
+    "Ali": "علي",
+    "Ahmed": "أحمد",
+    "Zain": "زين",
+    "Users": "المستخدمون",
+    "All-Tasks": "جميع المهام",
+    "Logout": "تسجيل الخروج",
+    "create": "إنشاء",
+    "close": "إغلاق",
+    "description": "الوصف",
+    "selectImage": "اختر صورة",
+    "addnewtask": "إضافة مهمة جديدة",
+    "areyousureuwantdiscardurchabges?": "هل أنت متأكد أنك تريد تجاهل التغييرات؟",
+    "areyousureuwanttodeletethistask?": "هل أنت متأكد أنك تريد حذف هذه المهمة؟",
+    "yes": "نعم",
+    "no": "لا",
+    "cancel": "إلغاء",
+    "AllUsers": "جميع المستخدمين",
+    "AllStatus": "جميع الحالات"
+
+
+  },
+  "users": {
+
+  },
+  "general": {
+    "loading": "جاري التحميل...",
+    "error": "حدث خطأ",
+    "success": "تمت العملية بنجاح",
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "create": "إنشاء"
+  },
+  "dashboard": {
+
+  },
+  "login": {
+
+  }
+}

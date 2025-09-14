@@ -1,0 +1,63 @@
+{
+  "tasks":{
+    "addTask": "Add Task",
+    "complete": "Complete",
+    "Search": "Search",
+    "Thestatus": "Status",
+    "Enteradaterange": "Enter a date range",
+    "ByUser": "by User",
+    "Delete":"Delete",
+    "Update": "Update",
+    "Status": "Status",
+    "DeadLineDate": "DeadLine Date",
+    "User": "User",
+    "Title": "Title",
+    "Image": "Image",
+    "InProgress": "In Progress",
+    "Moahamed": "Mohamed",
+    "Ali": "Ali",
+    "Ahmed": "Ahmed",
+    "Zain": "Zain",
+    "Users": "Users",
+    "All-Tasks": "All Tasks",
+    "Logout": "Logout",
+    "create": "Create",
+    "close": "Close",
+    "description": "Description",
+    "selectImage": "Select Image",
+    "addnewtask": "Add New Task",
+    "areyousureuwantdiscardurchabges?": "Are you sure you want to discard your changes?",
+    "areyousureuwanttodeletethistask?": "Are you sure you want to delete this task?",
+    "yes": "Yes",
+    "no": "No",
+    "cancel": "Cancel",
+    "AllUsers": "All Users",
+    "AllStatus": "All Status",
+    "completed": "Completed"
+
+
+
+
+  },
+
+  "users":{
+
+  },
+  "general":{
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Operation successful",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create"
+
+  },
+  "dashboard":{
+
+  },
+  "login":{
+
+  }
+}

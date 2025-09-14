@@ -1,0 +1,33 @@
+import { MatDialog, MatDialogRef, MatDialogModule } from '@angular/material/dialog';
+import { Component, OnInit } from '@angular/core';
+
+@Component({
+  selector: 'app-confirmation',
+  templateUrl: './confirmation.component.html',
+  styleUrls: ['./confirmation.component.scss'],
+
+})
+export class ConfirmationComponent implements OnInit {
+
+
+  constructor(
+   public dialog: MatDialogRef<ConfirmationComponent>,
+    public matDialog: MatDialog,
+  ) { }
+
+  ngOnInit(): void {
+  }
+
+
+  onConfirm() {
+    this.matDialog.closeAll();
+  }
+
+
+  close() {
+    this.dialog.close();
+  }
+
+
+
+}

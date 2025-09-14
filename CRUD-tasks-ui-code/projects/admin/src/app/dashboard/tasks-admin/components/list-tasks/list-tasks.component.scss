@@ -1,0 +1,89 @@
+button {
+    color: #FFF;
+    margin: 0 5px;
+    &.addTask {
+        background-color: #ca085a;
+        color: #FFF;
+        padding: 2px 23px;
+        font-size: 20px;
+    }
+}
+table{
+  img{
+          width: 60px!important;
+          height: 60px!important;
+          border-radius: 50%!important;
+          padding: 5px!important;
+        }
+  tbody{
+    tr{
+      td{
+
+      }
+    }
+  }
+}
+:host ::ng-deep {
+    table {
+        thead {
+            background-color: #bc1059!important;
+            .mat-header-cell {
+                color: #FFF;
+            }
+        }
+    }
+}
+
+.w-20 {
+    width: 20%!important;
+}
+
+.pagination-container {
+  margin-top: 20px;
+}
+
+
+.pagination-container .ngx-pagination {
+  display: flex;
+  gap: 5px;
+  list-style: none;
+  padding: 0;
+}
+
+.pagination-container .ngx-pagination li {
+  display: inline-block;
+}
+
+.pagination-container .ngx-pagination li a,
+.pagination-container .ngx-pagination li span {
+  display: block;
+  padding: 8px 14px;
+  border-radius: 6px;
+  background: #f8f9fa;
+  color: #007bff;
+  font-weight: 500;
+  border: 1px solid #dee2e6;
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+
+.pagination-container .ngx-pagination li a:hover {
+  background: #007bff;
+  color: #fff;
+  border-color: #007bff;
+}
+
+
+.pagination-container .ngx-pagination .current {
+  background: #007bff;
+  color: white;
+  border-color: #007bff;
+  font-weight: bold;
+}
+
+
+.pagination-container .ngx-pagination .disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
