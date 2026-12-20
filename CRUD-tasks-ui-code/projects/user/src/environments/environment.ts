@@ -4,7 +4,7 @@
 
 export const environment = {
   production: false,
-  baseApi:'https://tasks-be-main.onrender.com'
+  baseApi:'http://localhost:3000'
 };
 
 /*

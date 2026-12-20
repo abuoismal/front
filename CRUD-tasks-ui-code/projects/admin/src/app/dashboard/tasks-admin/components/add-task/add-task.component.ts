@@ -3,12 +3,19 @@ import { Component, Inject, inject, OnInit } from '@angular/core';
 import { FormBuilder, FormGroup, Validators } from '@angular/forms';
 import { MAT_DIALOG_DATA, MatDialog, MatDialogRef } from '@angular/material/dialog';
 import { TasksService } from '../../services/tasks.service';
-import * as moment from 'moment';
 import { ToastrService } from 'ngx-toastr';
 import { NgxSpinnerService } from 'ngx-spinner';
 import { ConfirmationComponent } from '../confirmation/confirmation.component';
 import { TranslateService } from '@ngx-translate/core';
 import { UsersService } from '../../../manage-users/services/users.service';
+
+// Format a date as YYYY-MM-DD (replaces the moment dependency for this
+// single use, which also removes moment from the bundle).
+const formatDate = (value: Date | string): string => {
+  const d = new Date(value);
+  const pad = (n: number) => String(n).padStart(2, '0');
+  return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+};
 
 
 
@@ -64,7 +71,7 @@ usersmapping(data: any[]) {
       userId: [this.data?.userId?._id || '', Validators.required],
       image: [this.data?.image || '', Validators.required],
       description: [this.data?.description || '', Validators.required],
-      deadline: [this.data?.deadline ? moment(this.data.deadline).format('YYYY-MM-DD') : '', Validators.required],
+      deadline: [this.data?.deadline ? formatDate(this.data.deadline) : '', Validators.required],
     });
     this.fromValues = this.newTaskForm.value;
   }
@@ -97,7 +104,7 @@ usersmapping(data: any[]) {
   }
 
   prepereFormdata() {
-    const deadlineFormatted = moment(this.newTaskForm.value['deadline']).format('YYYY-MM-DD');
+    const deadlineFormatted = formatDate(this.newTaskForm.value['deadline']);
     const formdata = new FormData();
 
     Object.entries(this.newTaskForm.value).forEach(([key, value]: any) => {

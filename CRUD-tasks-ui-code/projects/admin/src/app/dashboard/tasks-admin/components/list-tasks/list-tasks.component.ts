@@ -9,9 +9,16 @@ import { NgxSpinnerService } from 'ngx-spinner';
 import { ToastrService } from 'ngx-toastr';
 import { elementAt } from 'rxjs';
 import { ConfirmDeleteComponent } from '../../confirm-delete/confirm-delete.component';
-import * as moment from 'moment';
 import { TranslateService } from '@ngx-translate/core';
 import { UsersService } from '../../../manage-users/services/users.service';
+
+// Format a date as YYYY-MM-DD (replaces the moment dependency for this
+// single use, which also removes moment from the bundle).
+const formatDate = (value: Date | string): string => {
+  const d = new Date(value);
+  const pad = (n: number) => String(n).padStart(2, '0');
+  return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+};
 
 
 
@@ -130,7 +137,7 @@ getstatus(event: any) {
   getdate(event: any, type: any) {
     this.page = 1;
     this.filteration['page'] = 1
-    this.filteration[type] = moment(event.value).format('YYYY-MM-DD')
+    this.filteration[type] = formatDate(event.value)
     if(type =="todate" && this.filteration['todate'] !=="Invalid date") {
       this.getAllTasks();
     }
